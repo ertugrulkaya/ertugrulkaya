@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ertuğrul 👋
 
-<!--
-**ertugrulkaya/ertugrulkaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I make machines talk to software.**
 
-Here are some ideas to get you started:
+I'm a mechatronics engineer working in manufacturing since 2014.
+I connect CNCs, PLCs and robots, including older ones never designed
+to be connected, to MES, IIoT and cloud systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- **Machine connectivity:** SINUMERIK 840D, Siemens PLCs, OPC UA / OPC DA, MQTT
+- **Manufacturing software:** MES integration, tool life monitoring, machine data collection
+- **Full-stack development:** .NET, Angular, Docker Swarm
+
+### Background
+- Started in electronic maintenance, then moved into plant digitalization
+- On-site field support in Germany, France and Mexico
+- B.Sc. Mechatronics Engineering
+
+### Talk to me about
+Legacy CNC connectivity, OPC UA, or getting shop-floor data into your systems.
+
+📍 Bursa, Türkiye · 🗣️ Turkish, English
+
+<sub>Personal account. Views and code are my own.</sub>
