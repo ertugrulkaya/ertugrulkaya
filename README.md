@@ -19,6 +19,6 @@ to be connected, to MES, IIoT and cloud systems.
 ### Talk to me about
 Legacy CNC connectivity, OPC UA, or getting shop-floor data into your systems.
 
-📍 Bursa, Türkiye · 🗣️ Turkish, English
+📫 [LinkedIn](https://www.linkedin.com/in/ertugrulkayabasi) · 📍 Bursa, Türkiye · 🗣️ Turkish, English
 
 <sub>Personal account. Views and code are my own.</sub>
